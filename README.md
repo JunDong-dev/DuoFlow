@@ -17,7 +17,7 @@ Navigation: [Release status](#open-source-release-status) · [Installation](#ins
 | Paper | ✅ Available | [arXiv:2611.21530](https://arxiv.org/abs/2611.21530) |
 | Training, inference and evaluation code | ✅ Available | [GitHub](https://github.com/JunDong-dev/DuoFlow) · [Source files](scripts/) · [Configurations](configs/) |
 | Project page and video demos | ✅ Available | [Project page](https://jundong-dev.github.io/DuoFlow-project-page/) |
-| MotionSpeech dataset | ⏳ Data files pending | [Hugging Face](https://huggingface.co/datasets/JunDong-dev/motionspeech) |
+| MotionSpeech dataset | ✅ Available | [Hugging Face](https://huggingface.co/datasets/JunDong-dev/motionspeech) |
 | Pretrained DuoFlow, Motion VAE and PairAcc checkpoints | ⏳ Download links pending | — |
 
 ## Installation
